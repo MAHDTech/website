@@ -33,7 +33,7 @@ jobs:
       # `devenv test` runs `build` and verifies public/ before anything is published.
       - id: build_site
         name: Build and Verify Site
-        uses: tars-cloud/actions/composite/run-devenv@e237e0ca8fbf31df927e9418d6b94dd81a462a35 # v4.0.0
+        uses: tars-cloud/actions/composite/run-devenv@27cdc4752833575b5e7fb5248969a3f05dc219ed # v4.2.0
         env:
           # Years of experience come from the current month in Sydney.
           TZ: "Australia/Sydney"
